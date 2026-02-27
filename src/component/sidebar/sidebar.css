@@ -1,0 +1,133 @@
+.TOP_ssidebar {
+  background-color: #f4f6fb;
+  border-right: 1px solid #e4e7ef;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 16px 0;
+  transition: width 0.2s ease, padding 0.2s ease;
+}
+
+.TOP_ssidebar.collapsed {
+  width: 80px;
+  align-items: center;
+}
+
+.TOP_ssidebar.expanded {
+  width: 260px;
+  align-items: flex-start;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.sidebar-top,
+.sidebar-middle,
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-top {
+  width: 100%;
+  align-items: flex-start;
+  padding: 0 16px;
+  margin-bottom: 24px;
+}
+
+.icon-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.icon-button img {
+  width: 18px;
+  height: 18px;
+}
+
+.icon-button:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.sidebar-middle {
+  margin-top: 0;
+  padding: 0 16px;
+}
+
+.plus-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: #e4e8f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+.plus-button.plus-expanded {
+  width: auto;
+  height: 44px;
+  border-radius: 999px;
+  padding: 0 18px;
+  gap: 10px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.16);
+}
+
+.plus-button img {
+  width: 18px;
+  height: 18px;
+}
+
+.plus-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.sidebar-section-label {
+  margin-top: 32px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.plus-button:hover {
+  background-color: #dde3f8;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transform: translateY(-1px);
+}
+
+.sidebar-bottom {
+  gap: 16px;
+  margin-top: auto;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.bottom-item {
+  width: 100%;
+  justify-content: center;
+}
+
+.TOP_ssidebar.expanded .bottom-item {
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.bottom-label {
+  font-size: 14px;
+  color: #374151;
+}
